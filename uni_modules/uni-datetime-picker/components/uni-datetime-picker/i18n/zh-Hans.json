@@ -1,0 +1,22 @@
+{
+	"uni-datetime-picker.selectDate": "Pilih tanggal",
+      "uni-datetime-picker.selectTime": "Pilih waktu",
+      "uni-datetime-picker.selectDateTime": "Pilih tanggal dan waktu",
+      "uni-datetime-picker.startDate": "Tanggal mulai",
+      "uni-datetime-picker.endDate": "Tanggal akhir",
+      "uni-datetime-picker.startTime": "Waktu mulai",
+      "uni-datetime-picker.endTime": "Waktu akhir",
+      "uni-datetime-picker.ok": "OK",
+      "uni-datetime-picker.clear": "Hapus",
+      "uni-datetime-picker.cancel": "Batal",
+      "uni-datetime-picker.year": "Tahun",
+      "uni-datetime-picker.month": "Bulan",
+      "uni-calender.SUN": "Min",
+      "uni-calender.MON": "Sen",
+      "uni-calender.TUE": "Sel",
+      "uni-calender.WED": "Rab",
+      "uni-calender.THU": "Kam",
+      "uni-calender.FRI": "Jum",
+      "uni-calender.SAT": "Sab",
+      "uni-calender.confirm": "Konfirmasi"
+}

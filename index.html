@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-US" translate="no">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+		<meta name="google" content="notranslate">
+		<meta name="robots" content="notranslate">
+		<link rel="apple-touch-icon" href="/static/images/180x180.png">
+
+
+		<meta name="apple-mobile-web-app-title" content="tosmalls">
+
+
+		<title>
+			<%= htmlWebpackPlugin.options.title %>
+		</title>
+		<script>
+		window.wx = null;
+
+		</script>
+
+		<script>
+			var coverSupport = 'CSS' in window && typeof CSS.supports === 'function' && (CSS.supports('top: env(a)') || CSS.supports('top: constant(a)'))
+			document.write('<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0' + (coverSupport ? ', viewport-fit=cover' : '') + '" />')
+		</script>
+		<link rel="stylesheet" href="<%= BASE_URL %>static/index.<%= VUE_APP_INDEX_CSS_HASH %>.css" />
+		<style>
+			/* PC端样式 */
+			@media (min-width: 768px) {
+				body {
+					font-size: 16px;
+					padding: 20px;
+					width: 30%;
+					margin: 0 auto;
+				}
+				.wf-item {
+					width: calc((28vw - 2 * 10px - 10px) / 2) !important;
+					padding-bottom: 10px;
+				}
+				.uni-tabbar{
+					width: 27.5%;
+					margin: 0 auto;
+				}
+				/*.fixed-lb{*/
+				/*	position: initial !important;*/
+				/*}*/
+				.addAddress .keepBnt{
+					margin: 0 auto;
+					width: 27%;
+				}
+				/*.header {*/
+				/*	padding: 20px;*/
+				/*	font-size: 24px;*/
+				/*}*/
+
+				/*.content {*/
+				/*	width: 750px;*/
+				/*	margin: 0 auto;*/
+				/*}*/
+			}
+		</style>
+
+	</head>
+	<body>
+		<noscript>
+			<strong>Please enable JavaScript to continue.</strong>
+		</noscript>
+		<div id="app"></div>
+		<!-- built files will be auto injected -->
+<!--		<script src="https://plugin-code.salesmartly.com/js/project_443165_456342_1756906306.js"></script>-->
+	</body>
+</html>

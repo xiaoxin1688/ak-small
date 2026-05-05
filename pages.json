@@ -1,0 +1,2346 @@
+{
+	"easycom": {
+		"^w-(.*)": "@/uni_modules/wmf-code/components/w-$1/index.vue" //二维码条形码的配置 如果是uni_modules
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/guide/index",
+			"style": {
+				"app-plus": {
+					"titleNView": false //禁用原生导航栏
+				},
+				"navigationStyle": "custom",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"enablePullDownRefresh": true,
+				"navigationBarTitleText": "Home",
+				"navigationStyle": "custom",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/order_addcart/order_addcart",
+			"style": {
+				// "enablePullDownRefresh": true,
+				"navigationBarTitleText": "Cart",
+				"app-plus": {
+					// #ifdef APP-PLUS
+					"titleNView": {
+						"type": "default"
+					}
+					// #endif
+				}
+			}
+		},
+		{
+			"path": "pages/goods_details/index",
+			"style": {
+				"navigationBarTitleText": "Goods details",
+				"navigationStyle": "custom"
+			}
+		},
+    	{
+    			"path": "pages/share_goods_details/index",
+    			"style": {
+    				"navigationBarTitleText": "Goods details",
+    				"navigationStyle": "custom"
+    			}
+    		},
+		{
+			"path": "pages/user/index",
+			"style": {
+				"enablePullDownRefresh": true,
+				"navigationBarTitleText": "Personal center",
+				// #ifdef MP || APP-PLUS
+				"navigationStyle": "custom",
+				// "navigationBarBackgroundColor": "#e93323",
+				"navigationBarTextStyle": "black",
+				// #endif
+				"app-plus": {
+					// 将回弹属性关掉
+					"bounce": "none"
+				}
+			}
+		},
+		{
+			"path": "pages/goods_cate/goods_cate",
+			"style": {
+				"navigationBarTitleText": "Product classification",
+				// #ifdef MP || APP-PLUS
+				"navigationStyle": "custom",
+				// #endif
+				"app-plus": {
+					// #ifdef APP-PLUS
+					// "titleNView": {
+					// 	"type": "default"
+					// }
+					// #endif
+				}
+			}
+		},
+		{
+			"path": "pages/store_list/index",
+			"style": {
+				"navigationBarTitleText": "Store list",
+				// #ifdef MP || APP-PLUS
+				"navigationStyle": "custom",
+				// #endif
+				"app-plus": {
+					// #ifdef APP-PLUS
+					// "titleNView": {
+					// 	"type": "default"
+					// }
+					// #endif
+				}
+			}
+		},
+		{
+			"path" : "pages/fund/index",
+			"style" :
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/fund/plan",
+			"style" :
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/fund/order",
+			"style" :
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/fund/success",
+			"style" :
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+         {
+    			"path" : "pages/fund/transfer",
+    			"style" :
+    			{
+    				"navigationBarTitleText" : ""
+    			}
+    		},
+		{
+			"path" : "pages/fund/wallet",
+			"style" :
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+
+		{
+			"path" : "pages/fund/income",
+			"style" :
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+    	{
+    	   "path" : "pages/fund/record",
+    	   "style" :
+    		{
+    		   "navigationBarTitleText" : ""
+    		}
+        },
+        {
+            "path" : "pages/fund/append",
+            "style" :
+            {
+            "navigationBarTitleText" : ""
+           }
+        }
+	],
+	// "plugins": {
+	// 	"live-player-plugin": {
+	// 		"version": "1.3.2",
+	// 		"provider": "wx2b03c6e691cd7370"
+	// 	}
+	// },
+	"subPackages": [{
+			"root": "pages/users",
+			"name": "users",
+			"pages": [
+			{
+                        					"path": "task_record/index",
+                        					"style": {
+                        						"navigationBarTitleText": "Task Record",
+                        						"app-plus": {
+                        							// #ifdef APP-PLUS
+                        							"titleNView": {
+                        								"type": "default"
+                        							}
+                        							// #endif
+                        						}
+                        					}
+                        				},
+				{
+            					"path": "team/index",
+            					"style": {
+            						"navigationBarTitleText": "Team",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+                        	{
+                                    					"path": "team/list",
+                                    					"style": {
+                                    						"navigationBarTitleText": "Team",
+                                    						"app-plus": {
+                                    							// #ifdef APP-PLUS
+                                    							"titleNView": {
+                                    								"type": "default"
+                                    							}
+                                    							// #endif
+                                    						}
+                                    					}
+                                    				},
+			{
+					"path": "user_vip_areer/index",
+					"style": {
+						"navigationBarTitleText": "Experience record",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "privacy/index",
+					"style": {
+						"navigationBarTitleText": "Protocol",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "user_cancellation/index",
+					"style": {
+						"navigationBarTitleText": "Cancel account",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+
+
+				{
+					"path": "message_center/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Message Center",
+						"enablePullDownRefresh": true,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "message_center/messageDetail",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Message Center",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_invoice_order/index",
+					"style": {
+						"navigationBarTitleText": "Order details",
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "white"
+					}
+				},
+				{
+					"path": "scan_login/index",
+					"style": {
+						"navigationBarTitleText": "Authorized Login"
+					}
+				},
+				{
+					"path": "user_invoice_list/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Invoice Management",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_invoice_form/index",
+					"style": {
+						"navigationBarTitleText": "Add New Invoice",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				//#ifdef H5
+				{
+					"path": "alipay_invoke/index",
+					"style": {
+						"navigationBarTitleText": "Payment Reminder"
+					}
+				},
+				//#endif
+				{
+					"path": "wechat_login/index",
+					"style": {
+						"navigationBarTitleText": "Account Login",
+						"navigationStyle": "custom",
+						"app-plus": {
+							"scrollIndicator": false //禁用原生导航栏
+						}
+					}
+				}, {
+					"path": "binding_phone/index",
+					"style": {
+						"navigationBarTitleText": "Account Login",
+						"navigationStyle": "custom",
+						"app-plus": {
+							"scrollIndicator": false //禁用原生导航栏
+						}
+					}
+				},
+				{
+					"path": "retrievePassword/index",
+					"style": {
+						"navigationBarTitleText": "Forget The Password",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_set/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Set Up",
+						// #ifdef MP || APP-PLUS
+						"navigationStyle": "custom",
+						// #endif
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_info/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Personal Data",
+						// #ifdef MP || APP-PLUS
+						"navigationStyle": "custom",
+						// #endif
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "visit_list/index",
+					"style": {
+						"navigationBarTitleText": "Browsing History",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_goods_collection/index",
+					"style": {
+						"navigationBarTitleText": "Collect Items",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_sgin/index",
+					"style": {
+						"navigationBarTitleText": "Sign In",
+						"navigationStyle": "custom",
+						// #ifdef MP
+						// "navigationBarTextStyle": "white",
+						// "navigationBarBackgroundColor": "#e93323"
+						// #endif
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_sgin_list/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Sign-in Record",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_money/index",
+					"style": {
+						"navigationBarTitleText": "My Account",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_bill/index",
+					"style": {
+						"navigationBarTitleText": "Bill Details",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+            	{
+            					"path": "extract_list/index",
+            					"style": {
+            						"navigationBarTitleText": "Tarik Tunai",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+            {
+            					"path": "brokerage/index",
+            					"style": {
+            						"navigationBarTitleText": "Commission Details",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+				{
+					"path": "user_integral/index",
+					"style": {
+						"navigationBarTitleText": "Points Details",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "user_integral_detail/index",
+					"style": {
+						"navigationBarTitleText": "Points Details",
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_coupon/index",
+					"style": {
+						"navigationBarTitleText": "My Coupons",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_spread_user/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "My Promotion"
+					}
+				},
+				{
+					"path": "user_spread_code/index",
+					"style": {
+						"navigationBarTitleText": "Distribution Poster",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_spread_money/index",
+					"style": {
+						"navigationBarTitleText": "Commission Records"
+
+							// #ifdef MP
+							,
+						"navigationBarTextStyle": "black",
+						"navigationBarBackgroundColor": "#FFFFFF"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_distribution_info/index",
+					"style": {
+						"navigationBarTitleText": "Distribution Instructions"
+
+							// #ifdef MP
+							,
+						"navigationBarTextStyle": "black",
+						"navigationBarBackgroundColor": "#FFFFFF"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+            	{
+            					"path": "user_bank/index",
+            					"style": {
+            						"navigationBarTitleText": "User Bank",
+            						// #ifndef APP-PLUS
+            						"navigationBarTextStyle": "white",
+            						// #endif
+            						// #ifdef APP-PLUS
+            						"navigationBarTextStyle": "black",
+            						// #endif
+            						"navigationStyle": "custom",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+				{
+					"path": "user_cash/index",
+					"style": {
+						"navigationBarTitleText": "Withdraw Cash",
+						// #ifndef APP-PLUS
+						"navigationBarTextStyle": "white",
+						// #endif
+						// #ifdef APP-PLUS
+						"navigationBarTextStyle": "black",
+						// #endif
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+            {
+            					"path": "wallet_cash/index",
+            					"style": {
+            						"navigationBarTitleText": "Withdraw Cash",
+            						// #ifndef APP-PLUS
+            						"navigationBarTextStyle": "white",
+            						// #endif
+            						// #ifdef APP-PLUS
+            						"navigationBarTextStyle": "black",
+            						// #endif
+            						"navigationStyle": "custom",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+               },
+				{
+					"path": "user_cash/status",
+					"style": {
+						"navigationBarTitleText": "Withdrawal Review",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_vip/index",
+					"style": {
+						"navigationBarTitleText": "Member Center",
+						"navigationBarBackgroundColor": "#232323",
+						"navigationStyle": "custom"
+							// #ifdef MP || APP-PLUS
+							,
+						"navigationBarTextStyle": "white"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "user_distribution_level/index",
+					"style": {
+						"navigationBarTitleText": "Distribution Level",
+						"navigationBarBackgroundColor": "#232323",
+						"navigationStyle": "custom"
+							// #ifdef MP || APP-PLUS
+							,
+						"navigationBarTextStyle": "white"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_address_list/index",
+					"style": {
+						"navigationBarTitleText": "Address Management",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "user_agreement_list/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Policy Agreement",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_address/index",
+					"style": {
+						"navigationBarTitleText": "Add Address",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_address/addClient",
+					"style": {
+						"navigationBarTitleText": "Create a new shipping address",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_phone/index",
+					"style": {
+						"navigationBarTitleText": "Bind mobile phone",
+
+						// #ifdef MP
+						// "navigationBarTextStyle": "white",
+						// "navigationBarBackgroundColor": "#e93323"
+						// #endif
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+             	{
+                        					"path": "chose_recharge/index",
+                        					"style": {
+
+                        						"navigationBarTitleText": "Choose to pay",
+                        							"navigationStyle": "custom",
+                        						"app-plus": {
+                        							// #ifdef APP-PLUS
+                        							"titleNView": {
+                        								"type": "default"
+                        							}
+                        							// #endif
+                        						}
+                        					}
+                        				},
+				{
+					"path": "user_payment/index",
+					"style": {
+						"navigationBarTitleText": "Account Recharge",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+            	{
+            					"path": "offline_recharge/index",
+            					"style": {
+            						"navigationBarTitleText": "Offline Recharge",
+            						"navigationStyle": "custom",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+				{
+					"path": "user_pwd_edit/index",
+					"style": {
+						"navigationBarTitleText": "Change Password"
+
+							// #ifdef MP
+							// 	,
+							// "navigationBarTextStyle": "white"
+							// "navigationBarBackgroundColor": "#e93323"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_withdraw_pwd/index",
+					"style": {
+						"navigationBarTitleText": "Change Password"
+
+						// #ifdef MP
+						// 	,
+						// "navigationBarTextStyle": "white"
+						// "navigationBarBackgroundColor": "#e93323"
+						// #endif
+					,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "promoter-list/index",
+					"style": {
+						"navigationBarTitleText": "My Team"
+							// #ifdef MP
+							,
+						"navigationBarBackgroundColor": "#FFFFFF",
+						"navigationBarTextStyle": "black"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "promoter-order/index",
+					"style": {
+						"navigationBarTitleText": "Distribution Order"
+
+							// #ifdef MP
+							,
+						"navigationBarTextStyle": "black",
+						"navigationBarBackgroundColor": "#FFFFFF"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "promoter_rank/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "black",
+						"navigationBarTitleText": "Promoter Ranking",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "commission_rank/index",
+					"style": {
+						"navigationStyle": "custom",
+						// #ifdef APP-PLUS
+						"navigationBarTextStyle": "black",
+						// #endif
+						// #ifndef APP-PLUS
+						"navigationBarTextStyle": "white",
+						// #endif
+						"navigationBarTitleText": "Commission Ranking",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "user_return_list/index",
+					"style": {
+						"navigationBarTitleText": "After-sale Refund",
+						"navigationBarBackgroundColor": "#F5F5F5",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "login/index",
+					"style": {
+						"navigationBarTitleText": "Login",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+            	{
+            					"path": "login/indexNew",
+            					"style": {
+            						"navigationBarTitleText": "Login",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+            	{
+            					"path": "register/index",
+            					"style": {
+            						"navigationBarTitleText": "Register",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+            				},
+
+                        	{
+                                    					"path": "register/indexNew",
+                                    					"style": {
+                                    						"navigationBarTitleText": "Register",
+                                    						"app-plus": {
+                                    							// #ifdef APP-PLUS
+                                    							"titleNView": {
+                                    								"type": "default"
+                                    							}
+                                    							// #endif
+                                    						}
+                                    					}
+                                    				},
+				{
+					"path": "supplier/index",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "supplier/state",
+					"style": {
+						"navigationBarTitleText": "Review Progress",
+						"enablePullDownRefresh": false,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "supplier/record",
+					"style": {
+						"navigationBarTitleText": "Application Record",
+						"enablePullDownRefresh": false,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "agent/state",
+					"style": {
+						"navigationBarTitleText": "Review Progress",
+						"enablePullDownRefresh": false,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "distributor/apply",
+					"style": {
+						"navigationBarTitleText": "Distributor application",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "user_member_code/index",
+					"style": {
+						"navigationBarTitleText": "Member code",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/short_video",
+			"name": "shortVideo",
+			"pages": [{
+				"enablePullDownRefresh": false,
+				//#ifdef APP
+				"path": "appSwiper/index",
+				//#endif
+				//#ifndef APP
+				"path": "nvueSwiper/index",
+				//#endif
+				"style": {
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white",
+					"app-plus": {
+						"titleNView": false,
+						"bounce": "none"
+					}
+				}
+
+			}]
+		},
+		{
+			"root": "pages/store",
+			"name": "store",
+			"pages": [
+				{
+				  "path": "list/index",
+				  "style": {
+					"navigationBarTitleText": "Store list",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+				{
+				  //#ifdef APP
+				  "path": "mapnvue/index",
+				  //#endif
+				  //#ifndef APP
+				  "path": "map/index",
+				  //#endif
+				  "style": {
+				    "navigationBarTitleText": "Store map"
+				  }
+				},
+				{
+				  "path": "home/index",
+				  "style": {
+					"navigationBarTitleText": "Store",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+            	{
+            				  "path": "cmap/index",
+            				  "style": {
+            					"navigationBarTitleText": "Store",
+            					"navigationStyle": "custom",
+            					"navigationBarTextStyle": "white"
+            				  }
+            				},
+				{
+				  "path": "info/index",
+				  "style": {
+					"navigationStyle": "custom"
+				  }
+				},
+				{
+				  "path": "group_buy/index",
+				  "style": {
+					"navigationBarTitleText": "Store Ordering",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+				{
+				  "path": "group_cart/index",
+				  "style": {
+					"navigationBarTitleText": "Order-select products",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+				{
+				  "path": "table_code/index",
+				  "style": {
+					"navigationBarTitleText": "Scan code to order",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+				{
+				  "path": "table_confirm/index",
+				  "style": {
+					"navigationBarTitleText": "Order list",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+				{
+				  "path": "service/index",
+				  "style": {
+					"navigationBarTitleText": "Contact customer service",
+					"navigationStyle": "custom",
+					"navigationBarTextStyle": "white"
+				  }
+				},
+				{
+				  "path": "group_goods/index",
+				  "style": {
+					"navigationBarTitleText": "Order details",
+					"navigationBarBackgroundColor": "#F5F5F5"
+				  }
+				}
+			]
+		},
+		{
+			"root": "pages/activity",
+			"name": "activity",
+			"pages": [
+				{
+                                    					"path": "promotion/indexNew",
+                                    					"style": {
+                                    						"navigationStyle": "custom",
+                                    						"navigationBarTextStyle": "white",
+                                    						"navigationBarTitleText": "promoter"
+                                    					}
+                                   },
+			{
+                        					"path": "promotion/index",
+                        					"style": {
+                        						"navigationStyle": "custom",
+                        						"navigationBarTextStyle": "white",
+                        						"navigationBarTitleText": "promoter"
+                        					}
+                       },
+                   	{
+                                           					"path": "promotion/pages",
+                                           					"style": {
+                                           						"navigationStyle": "custom",
+                                           						"navigationBarTextStyle": "white",
+                                           						"navigationBarTitleText": "promoter"
+                                           					}
+                                          },
+				{
+            					"path": "redPork/index",
+            					"style": {
+            						"navigationStyle": "custom",
+            						"navigationBarTextStyle": "white",
+            						"navigationBarTitleText": "RedPork"
+            					}
+           },
+				{
+					"path" : "svip/index",
+					"style" :
+					{
+						"navigationStyle": "custom"
+					}
+				},
+			{
+					"path": "goods_bargain/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "white",
+						"navigationBarTitleText": "Bargain list"
+					}
+				},
+				{
+					"path": "goods_bargain_details/index",
+					"style": {
+						"navigationStyle": "custom"
+							// #ifdef MP
+							,
+						"navigationBarTextStyle": "white"
+							// #endif
+							,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "goods_combination/index",
+					"style": {
+						"navigationBarTitleText": "Group group list",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "goods_combination_status/index",
+					"style": {
+						"navigationBarTitleText": "Group sharing",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "goods_seckill/index",
+					"style": {
+						"navigationBarTitleText": "Limited time flash sale",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "goods_details/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "poster-poster/index",
+					"style": {
+						"navigationBarTitleText": "Bargain poster",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "bargain/index",
+					"style": {
+						"navigationBarTitleText": "Bargaining records",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "presell/index",
+					"style": {
+						"navigationBarTitleText": "Pre-sale list",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "points_mall/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "coupon/index",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+				{
+					"path": "new_customer/index",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				},
+            	{
+            					"path": "task/index",
+            					"style": {
+            						"navigationBarTitleText": "task",
+            						"navigationStyle": "custom",
+            						"enablePullDownRefresh": false
+            					}
+                },
+                {
+                	"path" : "public-welfare/public-welfare",
+                	"style" :
+                	{
+                		"navigationBarTitleText" : ""
+                	}
+                },
+                {
+                	"path" : "public-welfare/history",
+                	"style" :
+                	{
+                		"navigationBarTitleText" : ""
+                	}
+                }
+			]
+		},
+		{
+			"root": "pages/admin",
+			"name": "adminOrder",
+			"pages": [
+				{
+					"path": "user/list",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "User management"
+					}
+				},
+            	{
+            					"path": "scanCash/index",
+            					"style": {
+            						"navigationStyle": "custom",
+            						"navigationBarTitleText": "Scan Cash Record"
+            					}
+            				},
+            	{
+            		"path": "cash/index",
+            		"style": {
+            				"navigationStyle": "custom",
+            				"navigationBarTitleText": "Cash"
+            		}
+            	},
+                {
+                     "path": "cash/list",
+                     "style": {
+                           "navigationStyle": "custom",
+                           "navigationBarTitleText": "Cash Record"
+                     }
+                 },
+              {
+                "path": "cash/bank",
+                "style": {
+                  "navigationStyle": "custom",
+                  "navigationBarTitleText": "Cash Bank"
+                }
+              },
+				{
+					"path": "user/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "User details"
+					}
+				},
+				{
+					"path": "goods/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "Product management"
+					}
+				},
+				{
+					"path": "goods/specs",
+					"style": {
+						"navigationBarTitleText": "Modify price",
+						 "navigationBarBackgroundColor": "#F5F5F5",
+						 "app-plus": {
+						 	// #ifdef APP-PLUS
+						 	"titleNView": {
+						 		"type": "default"
+						 	}
+						 	// #endif
+						 }
+					}
+				},
+				{
+					"path": "goods/specsStock",
+					"style": {
+						"navigationBarTitleText": "Modify inventory",
+						 "navigationBarBackgroundColor": "#F5F5F5",
+						 "app-plus": {
+						 	// #ifdef APP-PLUS
+						 	"titleNView": {
+						 		"type": "default"
+						 	}
+						 	// #endif
+						 }
+					}
+				},
+				{
+					"path": "order/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "Order statistics",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "order/store"                                                                                                                                                                                 ,
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "Statistics",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "orderList/index",
+					"style": {
+						"navigationStyle": "custom",
+						"navigationBarTitleText": "Order management"
+					}
+				},
+				{
+					"path": "orderDetail/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "delivery/index",
+					"style": {
+						"navigationBarTitleText": "Send the goods",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "order_cancellation/index",
+					"style": {
+						"navigationBarTitleText": "Order write-off",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				 {
+					"path": "distribution/index",
+					"style": {
+						"navigationStyle": "custom",
+						"app-plus": {}
+					}
+				},
+				{
+					"path": "distribution/scanning/index",
+					"style": {
+						"navigationBarTitleText": "Order write-off",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "distribution/scanning/detail/index",
+					"style": {
+						"navigationBarTitleText": "Order write-off",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "distribution/orderDetail/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "work/index",
+					"style": {
+						"navigationBarTitleText": "Workbench",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "work/store",
+					"style": {
+						"navigationBarTitleText": "Workbench",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "logistics/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "refundOrderList/index",
+					"style": {
+						"navigationBarTitleText": "After-sales orders",
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "refund/index",
+					"style": {
+						"navigationBarTitleText": "Immediate refund"
+					}
+				}, {
+					"path": "refundOrderDetail/index",
+					"style": {
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "writeRecordList/index",
+					"style": {
+						"navigationBarBackgroundColor": "#F5F5F5",
+						"navigationBarTitleText": "Write-off records",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "offOrderResult/index",
+					"style": {
+						"navigationBarBackgroundColor": "#F5F5F5",
+						"navigationBarTitleText": "Scan code to write off"
+					}
+				}, {
+					"path": "writeOffCard/index",
+					"style": {
+						"navigationBarBackgroundColor": "#F5F5F5",
+						"navigationBarTitleText": "Secondary card write-off",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "spread/index",
+					"style": {
+						"navigationBarTitleText": "Contact customer service",
+						"navigationStyle": "custom",
+						"navigationBarTextStyle": "white"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/columnGoods",
+			"name": "columnGoods",
+			"pages": [{
+					"path": "live_list/index",
+					"style": {
+						"navigationBarTitleText": "Recommend good products"
+					}
+				},
+				{
+					"path": "rank/index",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": false
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/annex",
+			"pages": [{
+					"path": "web_view/index",
+					"style": {
+						"navigationBarTitleText": "",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "vip_paid/index",
+					"style": {
+						"navigationBarTitleText": "SVIP member",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "vip_paid_active/index",
+					"style": {
+						"navigationBarTitleText": "Member Center",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+
+					"path": "vip_paid_rights/index",
+					"style": {
+						"navigationBarTitleText": "Member rights",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+
+				},
+				{
+					"path": "vip_grade/index",
+					"style": {
+						"navigationBarTitleText": "Member Center",
+						"navigationBarTextStyle": "white",
+						"navigationBarBackgroundColor": "#302F35",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "record_list/index",
+					"style": {
+						"navigationBarTitleText": "Consumption record",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "vip_grade_active/index",
+					"style": {
+						"navigationBarTitleText": "Membership card activation",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "vip_coupon/index",
+					"style": {
+						"navigationBarTitleText": "Member Coupon",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "vip_clause/index",
+					"style": {
+						"navigationBarTitleText": "Membership Agreement",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "vip_active/index",
+					"style": {
+						"navigationBarTitleText": "Activate membership",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "offline_pay/index",
+					"style": {
+						"navigationBarTitleText": "Payment",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "offline_result/index",
+					"style": {
+						"navigationBarTitleText": "Payment result",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "special/index",
+					"style": {
+						"navigationBarTitleText": "Topic page",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+
+					}
+				},
+				{
+					"path": "vip_agreement/index",
+					"style": {
+						"navigationBarTitleText": "Member Service Agreement",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/extension",
+			"name": "extension",
+			"pages": [
+			{
+            					"path": "message/index",
+            					"style": {
+            						"navigationBarTitleText": "Messages",
+            						"app-plus": {
+            							// #ifdef APP-PLUS
+            							"titleNView": {
+            								"type": "default"
+            							}
+            							// #endif
+            						}
+            					}
+           },
+			{
+					"path": "invite_friend/index",
+					"style": {
+						"navigationBarTitleText": "Invite friends",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "customer_list/chat",
+					"style": {
+						"navigationBarTitleText": "Conversation details",
+						"navigationStyle": "custom",
+						"app-plus": {
+							"scrollIndicator": false //禁用原生导航栏
+								// #ifdef APP-PLUS
+								,
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						},
+						"disableScroll": true
+					}
+				},
+            {
+                          "path": "customer/index",
+                          "style": {
+                            "navigationBarTitleText": "My customer service",
+                            "navigationStyle": "custom",
+                            "app-plus": {
+                              "scrollIndicator": false //禁用原生导航栏
+                                // #ifdef APP-PLUS
+                                ,
+                              "titleNView": {
+                                "type": "default"
+                              }
+                              // #endif
+                            },
+                            "disableScroll": true
+                          }
+                      },
+				{
+					"path": "customer_list/feedback",
+					"style": {
+						"navigationBarTitleText": "My customer service",
+						"navigationBarTextStyle": "white",
+						"navigationBarBackgroundColor": "#3A3A3A",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "news_list/index",
+					"style": {
+						"navigationBarTitleText": "News",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "news_details/index",
+					"style": {
+						"navigationBarTitleText": "Information details",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/work",
+			"name": "work",
+			"pages": [{
+					"path": "userInfo/index",
+					"style": {
+						"navigationBarTitleText": "Customer information"
+					}
+				},
+				{
+					"path": "orderList/index",
+					"style": {
+						"navigationBarTitleText": "Transaction management"
+					}
+				},
+				{
+					"path": "orderDetail/index",
+					"style": {
+						"navigationBarTitleText": "Order details"
+					}
+				},
+				{
+					"path": "record/index",
+					"style": {
+						"navigationBarTitleText": "Record"
+					}
+				},
+				{
+					"path": "groupInfo/index",
+					"style": {
+						"navigationBarTitleText": ""
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/goods",
+			"name": "goods",
+			"pages": [{
+					"path": "goods_list/index",
+					"style": {
+						"enablePullDownRefresh": true,
+						"navigationBarTitleText": "Product list",
+						"navigationBarTextStyle": "black",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "goods_search/index",
+					"style": {
+						"navigationBarTitleText": "Search for products",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "order_pay_status/index",
+					"style": {
+						"navigationBarTitleText": "Payment successful",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "goods_comment_list/index",
+					"style": {
+						"navigationBarTitleText": "Product rating",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "goods_comment_con/index",
+					"style": {
+						"navigationBarTitleText": "Product evaluation",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "goods_comment_con/comment_con",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Review details",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "goods_comment_con/lottery_comment",
+					"style": {
+						"navigationBarTitleText": "Order evaluation",
+						"navigationStyle": "custom",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "goods_logistics/index",
+					"style": {
+						"navigationBarTitleText": "Logistics information",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "goods_return_list/index",
+					"style": {
+						"navigationBarTitleText": "Batch refund",
+						"navigationBarBackgroundColor": "#F5F5F5",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "goods_return/index",
+					"style": {
+						"navigationBarTitleText": "Apply for return",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "order_details/index",
+					"style": {
+						"navigationBarTitleText": "Order details",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "order_list/index",
+					"style": {
+						"navigationBarTitleText": "My order",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "order_refund_goods/index",
+					"style": {
+						"navigationBarTitleText": "Return goods",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path": "order_confirm/index",
+					"style": {
+						"navigationBarTitleText": "Submit order",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "lottery/grids/index",
+					"style": {
+						"navigationBarTitleText": "Sweepstakes",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "lottery/wheel/index",
+					"style": {
+						"navigationBarTitleText": "Sweepstakes"
+					}
+				},
+				{
+					"path": "lottery/grids/record",
+					"style": {
+						"navigationBarTitleText": "Winning record",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}, {
+					"path": "cashier/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "Order payment",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+
+				}, {
+					"path": "order_after_details/index",
+					"style": {
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"navigationBarTextStyle":"black",
+						"navigationBarTitleText": "After-sales details",
+						"enablePullDownRefresh": false,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+
+				},
+				{
+					"path": "match_pay/index",
+					"style": {
+						"navigationBarTitleText": "Purchase together",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/behalf",
+			"name": "behalf",
+			"pages": [{
+					"path": "user_list/index",
+					"style": {
+						"navigationBarTitleText": "Place orders on behalf of customers",
+						"navigationBarTextStyle": "black",
+						"navigationBarBackgroundColor": "#F5F5F5",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path" : "goods_list/index",
+					"style" :
+					{
+						"navigationBarTitleText" : "",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh" : false
+					}
+				},
+				{
+					"path" : "record/index",
+					"style" :
+					{
+						"navigationBarTitleText" : "Order record",
+						"enablePullDownRefresh" : false,
+						"navigationBarBackgroundColor":"#f5f5f5",
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				},
+				{
+					"path" : "order_confirm/index",
+					"style" :
+					{
+						"navigationBarTitleText" : "",
+						"enablePullDownRefresh" : false,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path" : "cashier/index",
+					"style" :
+					{
+						"navigationBarTitleText" : "Order payment",
+						"enablePullDownRefresh" : false,
+						"app-plus": {
+							// #ifdef APP-PLUS
+							"titleNView": {
+								"type": "default"
+							}
+							// #endif
+						}
+					}
+				}
+			]
+		}
+	],
+	"tabBar": {
+		"color": "#282828",
+		"selectedColor": "#E93323",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/images/1-001.png",
+				"selectedIconPath": "static/images/1-002.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/goods_cate/goods_cate",
+				"iconPath": "static/images/2-001.png",
+				"selectedIconPath": "static/images/2-002.png",
+				"text": "分类"
+			},
+			{
+				"pagePath": "pages/store_list/index",
+				"iconPath": "static/images/3-001.png",
+				"selectedIconPath": "static/images/3-002.png",
+				"text": "门店"
+			},
+			{
+				"pagePath": "pages/order_addcart/order_addcart",
+				"iconPath": "static/images/4-001.png",
+				"selectedIconPath": "static/images/4-002.png",
+				"text": "购物车"
+			},
+			{
+				"pagePath": "pages/user/index",
+				"iconPath": "static/images/5-001.png",
+				"selectedIconPath": "static/images/5-002.png",
+				"text": "我的"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "loading...",
+		"navigationBarBackgroundColor": "#fff",
+		"backgroundColor": "#F8F8F8",
+		"titleNView": false
+	},
+	"condition": { //模式配置，仅开发期间生效
+		"current": 0, //当前激活的模式(list 的索引项)
+		"list": [{
+			"name": "", //模式名称
+			"path": "", //启动页面，必选
+			"query": "" //启动参数，在页面的onLoad函数里面得到
+		}]
+	}
+}
